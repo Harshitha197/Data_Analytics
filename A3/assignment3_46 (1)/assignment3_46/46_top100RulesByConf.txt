@@ -1,0 +1,100 @@
+> [Godfather: Part II, The (1974)] -> [Godfather, The (1972)] | Confidence: 0.79 | Support: 0.1400
+> [Sleepless in Seattle (1993)] -> [Forrest Gump (1994)] | Confidence: 0.78 | Support: 0.1071
+> [Back to the Future Part II (1989)] -> [Back to the Future (1985)] | Confidence: 0.78 | Support: 0.0857
+> [Minority Report (2002)] -> [Matrix, The (1999)] | Confidence: 0.76 | Support: 0.1071
+> [Terminator, The (1984)] -> [Matrix, The (1999)] | Confidence: 0.76 | Support: 0.1219
+> [V for Vendetta (2006)] -> [Matrix, The (1999)] | Confidence: 0.75 | Support: 0.0857
+> [Sin City (2005)] -> [Matrix, The (1999)] | Confidence: 0.75 | Support: 0.0840
+> [Mrs. Doubtfire (1993)] -> [Forrest Gump (1994)] | Confidence: 0.74 | Support: 0.1236
+> [Star Wars: Episode I - The Phantom Menace (1999)] -> [Matrix, The (1999)] | Confidence: 0.74 | Support: 0.1038
+> [Pretty Woman (1990)] -> [Forrest Gump (1994)] | Confidence: 0.74 | Support: 0.1219
+> [Iron Man (2008)] -> [Matrix, The (1999)] | Confidence: 0.74 | Support: 0.0890
+> [O Brother, Where Art Thou? (2000)] -> [Matrix, The (1999)] | Confidence: 0.74 | Support: 0.0840
+> [WALL·E (2008)] -> [Matrix, The (1999)] | Confidence: 0.74 | Support: 0.1021
+> [Fifth Element, The (1997)] -> [Matrix, The (1999)] | Confidence: 0.73 | Support: 0.1071
+> [Four Weddings and a Funeral (1994)] -> [Forrest Gump (1994)] | Confidence: 0.73 | Support: 0.0840
+> [Cast Away (2000)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.73 | Support: 0.0840
+> [Home Alone (1990)] -> [Forrest Gump (1994)] | Confidence: 0.73 | Support: 0.0873
+> [Lord of the Rings: The Return of the King, The (2003)] -> [Lord of the Rings: The Fellowship of the Ring, The (2001)] | Confidence: 0.73 | Support: 0.1614
+> [Lord of the Rings: The Two Towers, The (2002)] -> [Lord of the Rings: The Fellowship of the Ring, The (2001)] | Confidence: 0.73 | Support: 0.1697
+> [Taxi Driver (1976)] -> [Pulp Fiction (1994)] | Confidence: 0.72 | Support: 0.0988
+> [Indiana Jones and the Temple of Doom (1984)] -> [Matrix, The (1999)] | Confidence: 0.72 | Support: 0.0890
+> [Trainspotting (1996)] -> [Pulp Fiction (1994)] | Confidence: 0.72 | Support: 0.0873
+> [Clear and Present Danger (1994)] -> [True Lies (1994)] | Confidence: 0.71 | Support: 0.0906
+> [Babe (1995)] -> [Forrest Gump (1994)] | Confidence: 0.71 | Support: 0.1071
+> [Ocean's Eleven (2001)] -> [Matrix, The (1999)] | Confidence: 0.71 | Support: 0.1071
+> [Big Lebowski, The (1998)] -> [Matrix, The (1999)] | Confidence: 0.71 | Support: 0.0939
+> [Batman Forever (1995)] -> [Batman (1989)] | Confidence: 0.71 | Support: 0.0972
+> [Catch Me If You Can (2002)] -> [Matrix, The (1999)] | Confidence: 0.71 | Support: 0.1005
+> [Spider-Man (2002)] -> [Lord of the Rings: The Fellowship of the Ring, The (2001)] | Confidence: 0.71 | Support: 0.1038
+> [Indiana Jones and the Last Crusade (1989)] -> [Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)] | Confidence: 0.71 | Support: 0.1236
+> [Kill Bill: Vol. 1 (2003)] -> [Matrix, The (1999)] | Confidence: 0.71 | Support: 0.1153
+> [Ghost (1990)] -> [Forrest Gump (1994)] | Confidence: 0.70 | Support: 0.0939
+> [Inception (2010)] -> [Matrix, The (1999)] | Confidence: 0.70 | Support: 0.1186
+> [Green Mile, The (1999)] -> [Matrix, The (1999)] | Confidence: 0.70 | Support: 0.0956
+> [Bourne Identity, The (2002)] -> [Matrix, The (1999)] | Confidence: 0.70 | Support: 0.0939
+> [American History X (1998)] -> [Pulp Fiction (1994)] | Confidence: 0.69 | Support: 0.1170
+> [Nightmare Before Christmas, The (1993)] -> [Forrest Gump (1994)] | Confidence: 0.69 | Support: 0.0840
+> [Beauty and the Beast (1991)] -> [Aladdin (1992)] | Confidence: 0.69 | Support: 0.1301
+> [Reservoir Dogs (1992)] -> [Matrix, The (1999)] | Confidence: 0.69 | Support: 0.1120
+> [E.T. the Extra-Terrestrial (1982)] -> [Matrix, The (1999)] | Confidence: 0.69 | Support: 0.0939
+> [Goodfellas (1990)] -> [Pulp Fiction (1994)] | Confidence: 0.69 | Support: 0.1153
+> [Inglourious Basterds (2009)] -> [Matrix, The (1999)] | Confidence: 0.68 | Support: 0.0824
+> [Aliens (1986)] -> [Matrix, The (1999)] | Confidence: 0.68 | Support: 0.1137
+> [Departed, The (2006)] -> [Matrix, The (1999)] | Confidence: 0.68 | Support: 0.1021
+> [Kill Bill: Vol. 2 (2004)] -> [Kill Bill: Vol. 1 (2003)] | Confidence: 0.68 | Support: 0.0972
+> [Monsters, Inc. (2001)] -> [Matrix, The (1999)] | Confidence: 0.68 | Support: 0.1170
+> [Full Metal Jacket (1987)] -> [Forrest Gump (1994)] | Confidence: 0.68 | Support: 0.0857
+> [Ghostbusters (a.k.a. Ghost Busters) (1984)] -> [Star Wars: Episode IV - A New Hope (1977)] | Confidence: 0.67 | Support: 0.0988
+> [Batman Begins (2005)] -> [Lord of the Rings: The Fellowship of the Ring, The (2001)] | Confidence: 0.67 | Support: 0.0988
+> [Dances with Wolves (1990)] -> [Forrest Gump (1994)] | Confidence: 0.67 | Support: 0.1285
+> [Snatch (2000)] -> [Matrix, The (1999)] | Confidence: 0.67 | Support: 0.0840
+> [Star Wars: Episode VI - Return of the Jedi (1983)] -> [Star Wars: Episode IV - A New Hope (1977)] | Confidence: 0.67 | Support: 0.1680
+> [Lord of the Rings: The Fellowship of the Ring, The (2001)] -> [Matrix, The (1999)] | Confidence: 0.67 | Support: 0.1746
+> [Crouching Tiger, Hidden Dragon (Wo hu cang long) (2000)] -> [Matrix, The (1999)] | Confidence: 0.67 | Support: 0.0906
+> [Incredibles, The (2004)] -> [Matrix, The (1999)] | Confidence: 0.67 | Support: 0.1005
+> [Outbreak (1995)] -> [True Lies (1994)] | Confidence: 0.67 | Support: 0.0857
+> [Jumanji (1995)] -> [Forrest Gump (1994)] | Confidence: 0.67 | Support: 0.0923
+> [Ace Ventura: Pet Detective (1994)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.67 | Support: 0.1054
+> [Gladiator (2000)] -> [Matrix, The (1999)] | Confidence: 0.67 | Support: 0.1318
+> [Star Wars: Episode V - The Empire Strikes Back (1980)] -> [Star Wars: Episode IV - A New Hope (1977)] | Confidence: 0.67 | Support: 0.1779
+> [X-Men (2000)] -> [Matrix, The (1999)] | Confidence: 0.66 | Support: 0.1104
+> [Mask, The (1994)] -> [Forrest Gump (1994)] | Confidence: 0.66 | Support: 0.1071
+> [Crimson Tide (1995)] -> [Fugitive, The (1993)] | Confidence: 0.66 | Support: 0.0873
+> [Groundhog Day (1993)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.66 | Support: 0.1219
+> [Shrek (2001)] -> [Matrix, The (1999)] | Confidence: 0.66 | Support: 0.1334
+> [Harry Potter and the Chamber of Secrets (2002)] -> [Matrix, The (1999)] | Confidence: 0.66 | Support: 0.0857
+> [Good Will Hunting (1997)] -> [Forrest Gump (1994)] | Confidence: 0.66 | Support: 0.1170
+> [Finding Nemo (2003)] -> [Forrest Gump (1994)] | Confidence: 0.65 | Support: 0.1186
+> [Ferris Bueller's Day Off (1986)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.65 | Support: 0.0873
+> [Seven (a.k.a. Se7en) (1995)] -> [Pulp Fiction (1994)] | Confidence: 0.65 | Support: 0.1746
+> [Breakfast Club, The (1985)] -> [Forrest Gump (1994)] | Confidence: 0.65 | Support: 0.1021
+> [Men in Black (a.k.a. MIB) (1997)] -> [Matrix, The (1999)] | Confidence: 0.65 | Support: 0.1236
+> [Lord of the Rings: The Fellowship of the Ring, The (2001)] -> [Lord of the Rings: The Two Towers, The (2002)] | Confidence: 0.65 | Support: 0.1697
+> [Willy Wonka & the Chocolate Factory (1971)] -> [Star Wars: Episode IV - A New Hope (1977)] | Confidence: 0.65 | Support: 0.0956
+> [Clerks (1994)] -> [Pulp Fiction (1994)] | Confidence: 0.65 | Support: 0.0890
+> [Truman Show, The (1998)] -> [Forrest Gump (1994)] | Confidence: 0.65 | Support: 0.1071
+> [Interview with the Vampire: The Vampire Chronicles (1994)] -> [Batman (1989)] | Confidence: 0.65 | Support: 0.0824
+> [Monty Python and the Holy Grail (1975)] -> [Star Wars: Episode IV - A New Hope (1977)] | Confidence: 0.65 | Support: 0.1054
+> [There's Something About Mary (1998)] -> [Matrix, The (1999)] | Confidence: 0.65 | Support: 0.0873
+> [Memento (2000)] -> [Fight Club (1999)] | Confidence: 0.65 | Support: 0.1318
+> [Eternal Sunshine of the Spotless Mind (2004)] -> [Fight Club (1999)] | Confidence: 0.64 | Support: 0.0956
+> [Saving Private Ryan (1998)] -> [Matrix, The (1999)] | Confidence: 0.64 | Support: 0.1565
+> [Speed (1994)] -> [Forrest Gump (1994)] | Confidence: 0.64 | Support: 0.1269
+> [True Lies (1994)] -> [Batman (1989)] | Confidence: 0.64 | Support: 0.1384
+> [Being John Malkovich (1999)] -> [Matrix, The (1999)] | Confidence: 0.64 | Support: 0.0824
+> [Firm, The (1993)] -> [Jurassic Park (1993)] | Confidence: 0.64 | Support: 0.0824
+> [GoldenEye (1995)] -> [Forrest Gump (1994)] | Confidence: 0.64 | Support: 0.1054
+> [Shining, The (1980)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.64 | Support: 0.0906
+> [Beautiful Mind, A (2001)] -> [Matrix, The (1999)] | Confidence: 0.64 | Support: 0.0988
+> [Apollo 13 (1995)] -> [Forrest Gump (1994)] | Confidence: 0.64 | Support: 0.1549
+> [Clockwork Orange, A (1971)] -> [American Beauty (1999)] | Confidence: 0.63 | Support: 0.0939
+> [Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001)] -> [Matrix, The (1999)] | Confidence: 0.63 | Support: 0.0824
+> [Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.63 | Support: 0.0824
+> [Lion King, The (1994)] -> [Forrest Gump (1994)] | Confidence: 0.63 | Support: 0.1417
+> [Up (2009)] -> [Matrix, The (1999)] | Confidence: 0.63 | Support: 0.0906
+> [Usual Suspects, The (1995)] -> [Shawshank Redemption, The (1994)] | Confidence: 0.63 | Support: 0.1697
+> [Alien (1979)] -> [Matrix, The (1999)] | Confidence: 0.63 | Support: 0.1087
+> [Back to the Future (1985)] -> [Forrest Gump (1994)] | Confidence: 0.63 | Support: 0.1301
+> [Star Trek: Generations (1994)] -> [Forrest Gump (1994)] | Confidence: 0.63 | Support: 0.0857
+> [Dumb & Dumber (Dumb and Dumber) (1994)] -> [Forrest Gump (1994)] | Confidence: 0.62 | Support: 0.0906
